@@ -7,7 +7,7 @@ cask "earbudstray" do
   desc "Battery and settings for J53 Bluetooth earbuds"
   homepage "https://github.com/lorypelli/EarBudsTray"
 
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "EarBudsTray.app"
 
