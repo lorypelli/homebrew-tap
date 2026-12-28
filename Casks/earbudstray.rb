@@ -1,8 +1,8 @@
 cask "earbudstray" do
-  version :latest
-  sha256 :no_check
+  version "2026.12.28,35"
+  sha256 "6d2147589105b3419c23a5d1afe006881c9f972cd268a7d0557681f689b80559"
 
-  url "https://github.com/lorypelli/EarBudsTray/releases/latest/download/EarBudsTray.dmg"
+  url "https://github.com/lorypelli/EarBudsTray/releases/download/#{version.csv.first}/EarBudsTray.dmg"
   name "EarBudsTray"
   desc "Battery and settings for J53 Bluetooth earbuds"
   homepage "https://github.com/lorypelli/EarBudsTray"
