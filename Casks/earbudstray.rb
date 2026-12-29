@@ -12,10 +12,7 @@ cask "earbudstray" do
   app "EarBudsTray.app"
 
   postflight_steps do
-    run "/usr/bin/xattr",
-        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/EarBudsTray.app"],
-        writable_paths: ["EarBudsTray.app"],
-        writable_base:  :appdir
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/EarBudsTray.app"]
   end
 
   uninstall quit: "dev.lorypelli.EarBudsTray"
