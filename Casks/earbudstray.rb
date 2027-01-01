@@ -1,6 +1,6 @@
 cask "earbudstray" do
-  version "2027.1.1,92"
-  sha256 "b80f67eb9aeaa11659c9fefa8439ed7fa93bf568f7f1d2d750492c1899cfc23d"
+  version "2027.1.1,93"
+  sha256 "5c4c81c3559d4577941babb7a8c9496ef6fd95b6f83b59fd87865b853fb8139d"
 
   url "https://github.com/lorypelli/EarBudsTray/releases/download/#{version.csv.first}/EarBudsTray.dmg"
   name "EarBudsTray"
